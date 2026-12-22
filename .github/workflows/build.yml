@@ -14,7 +14,7 @@ jobs:
       # Loom 1.9.2 (build.gradle) braucht Gradle 8, mit Gradle 9 bricht der Build ab
       - uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '8.12.1'
+          gradle-version: '9.2.1'
 
       - name: Projektordner suchen
         id: projekt
